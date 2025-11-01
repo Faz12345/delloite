@@ -1,0 +1,21 @@
+# render.yaml
+services:
+  - type: web
+    name: gen-ai-voice-assistant
+    env: docker
+    plan: free
+    region: oregon
+
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+
+    # The port Streamlit runs on
+    envVars:
+      - key: PORT
+        value: 8501
+
+    # Optional — Health check
+    healthCheckPath: /
+
+    # Auto-deploy on every push
+    autoDeploy: true

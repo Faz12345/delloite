@@ -1,0 +1,9 @@
+Diabetes Mellitus is a metabolic disorder that occurs when the body cannot properly regulate blood sugar levels. It happens either because the pancreas does not produce enough insulin (Type 1) or the body becomes resistant to insulin (Type 2). Patients often experience fatigue, excessive thirst, frequent urination, and unexplained weight loss. Long-term complications can affect the eyes, kidneys, and nerves. Regular exercise, balanced diet, and prescribed medications help control blood sugar levels.
+
+Asthma is a chronic condition affecting the airways of the lungs, causing inflammation and narrowing that lead to wheezing, shortness of breath, chest tightness, and coughing. Common triggers include allergens such as pollen, dust, or animal dander. Managing asthma involves avoiding triggers, using inhalers, and monitoring lung function regularly.
+
+Hypertension, commonly known as high blood pressure, is a condition where the pressure of blood against artery walls remains persistently elevated. It is often asymptomatic but increases risks of stroke, heart attack, and kidney failure. Maintaining a low-sodium diet, regular exercise, stress management, and prescribed medications are key to controlling blood pressure.
+
+Pneumonia is a serious lung infection where the alveoli (air sacs) fill with fluid or pus. It can be caused by bacteria, viruses, or fungi. Symptoms include high fever, chest pain, productive cough, and difficulty breathing. Treatment depends on the cause but usually involves antibiotics, rest, and hydration.
+
+Migraine is more than just a headache — it’s a complex neurological condition characterized by severe throbbing pain, sensitivity to light or sound, nausea, and sometimes visual disturbances called aura. Management includes avoiding triggers like stress or certain foods, taking prescribed medications, and maintaining good sleep hygiene.
